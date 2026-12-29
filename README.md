@@ -32,6 +32,7 @@ python3 seed.py --rows 100000 --reset
 python3 verify.py
 python3 bench.py --repeats 1 --warmups 0 --output results/smoke
 ```
+The purpose of seed.py is to prepare the PostgreSQL database for our performance experiments.
 
 100,000 rows are enough to validate the workflow, not to draw meaningful
 performance conclusions. Use the full 5-million-row run for the case study.
